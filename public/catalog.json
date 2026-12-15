@@ -1,0 +1,267 @@
+{
+  "brand": "FORM / STUDIO",
+  "heading": "Try the Look.",
+  "sub": "Six looks on one ring. Drag it, spin it, shop it.",
+  "currency": "$",
+  "cta": "Add all to cart",
+  "looks": [
+    {
+      "id": "studio-one",
+      "name": "Studio One",
+      "total": 271,
+      "src": "assets/models/look-1.webp",
+      "metrics": {
+        "w": 372,
+        "h": 1200,
+        "feet": 0.9958,
+        "footW": 0.7742,
+        "footCx": 0.4247,
+        "bytes": 63154
+      },
+      "articles": [
+        {
+          "name": "Heavy Boxy Tee — Black",
+          "price": 48,
+          "pin": [
+            0.5,
+            0.27
+          ],
+          "thumb": "assets/products/look-1-1.webp"
+        },
+        {
+          "name": "Baggy Denim 001 — Light Wash",
+          "price": 128,
+          "pin": [
+            0.46,
+            0.63
+          ],
+          "thumb": "assets/products/look-1-2.webp"
+        },
+        {
+          "name": "Court Low Sneaker — White",
+          "price": 95,
+          "pin": [
+            0.62,
+            0.95
+          ],
+          "thumb": "assets/products/look-1-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "off-duty",
+      "name": "Off Duty",
+      "total": 281,
+      "src": "assets/models/look-2.webp",
+      "metrics": {
+        "w": 395,
+        "h": 1200,
+        "feet": 0.9958,
+        "footW": 0.6405,
+        "footCx": 0.4646,
+        "bytes": 67056
+      },
+      "articles": [
+        {
+          "name": "Heavy Boxy Tee — White",
+          "price": 48,
+          "pin": [
+            0.5,
+            0.27
+          ],
+          "thumb": "assets/products/look-2-1.webp"
+        },
+        {
+          "name": "Baggy Denim 002 — Ice Wash",
+          "price": 138,
+          "pin": [
+            0.48,
+            0.63
+          ],
+          "thumb": "assets/products/look-2-2.webp"
+        },
+        {
+          "name": "Court Low Sneaker — White",
+          "price": 95,
+          "pin": [
+            0.4,
+            0.95
+          ],
+          "thumb": "assets/products/look-2-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "gray-area",
+      "name": "Gray Area",
+      "total": 390,
+      "src": "assets/models/look-3.webp",
+      "metrics": {
+        "w": 414,
+        "h": 1200,
+        "feet": 0.9958,
+        "footW": 0.6618,
+        "footCx": 0.4807,
+        "bytes": 90220
+      },
+      "articles": [
+        {
+          "name": "Cloud Hoodie — Heather",
+          "price": 118,
+          "pin": [
+            0.5,
+            0.28
+          ],
+          "thumb": "assets/products/look-3-1.webp"
+        },
+        {
+          "name": "Cargo Trouser — Charcoal",
+          "price": 142,
+          "pin": [
+            0.46,
+            0.64
+          ],
+          "thumb": "assets/products/look-3-2.webp"
+        },
+        {
+          "name": "Runner 2000 — Fog",
+          "price": 130,
+          "pin": [
+            0.58,
+            0.95
+          ],
+          "thumb": "assets/products/look-3-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "rust-and-run",
+      "name": "Rust & Run",
+      "total": 370,
+      "src": "assets/models/look-4.webp",
+      "metrics": {
+        "w": 350,
+        "h": 1200,
+        "feet": 0.9958,
+        "footW": 0.8114,
+        "footCx": 0.5257,
+        "bytes": 91068
+      },
+      "articles": [
+        {
+          "name": "Crewneck Knit — Brick",
+          "price": 132,
+          "pin": [
+            0.5,
+            0.28
+          ],
+          "thumb": "assets/products/look-4-1.webp"
+        },
+        {
+          "name": "Baggy Denim 003 — Stone",
+          "price": 128,
+          "pin": [
+            0.48,
+            0.64
+          ],
+          "thumb": "assets/products/look-4-2.webp"
+        },
+        {
+          "name": "Suede Trainer — Sand",
+          "price": 110,
+          "pin": [
+            0.42,
+            0.95
+          ],
+          "thumb": "assets/products/look-4-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "field-notes",
+      "name": "Field Notes",
+      "total": 481,
+      "src": "assets/models/look-5.webp",
+      "metrics": {
+        "w": 357,
+        "h": 1200,
+        "feet": 0.9958,
+        "footW": 0.6359,
+        "footCx": 0.4608,
+        "bytes": 53936
+      },
+      "articles": [
+        {
+          "name": "Merino Crew — Olive",
+          "price": 145,
+          "pin": [
+            0.5,
+            0.28
+          ],
+          "thumb": "assets/products/look-5-1.webp"
+        },
+        {
+          "name": "Pleated Trouser — Chocolate",
+          "price": 156,
+          "pin": [
+            0.47,
+            0.64
+          ],
+          "thumb": "assets/products/look-5-2.webp"
+        },
+        {
+          "name": "Leather Loafer — Espresso",
+          "price": 180,
+          "pin": [
+            0.56,
+            0.95
+          ],
+          "thumb": "assets/products/look-5-3.webp"
+        }
+      ]
+    },
+    {
+      "id": "layer-player",
+      "name": "Layer Player",
+      "total": 319,
+      "src": "assets/models/look-6.webp",
+      "metrics": {
+        "w": 335,
+        "h": 1200,
+        "feet": 0.9958,
+        "footW": 0.7104,
+        "footCx": 0.4896,
+        "bytes": 83640
+      },
+      "articles": [
+        {
+          "name": "Layered Longsleeve — Ash",
+          "price": 86,
+          "pin": [
+            0.5,
+            0.28
+          ],
+          "thumb": "assets/products/look-6-1.webp"
+        },
+        {
+          "name": "Baggy Denim 004 — Sky",
+          "price": 138,
+          "pin": [
+            0.48,
+            0.64
+          ],
+          "thumb": "assets/products/look-6-2.webp"
+        },
+        {
+          "name": "Court Low Sneaker — White",
+          "price": 95,
+          "pin": [
+            0.4,
+            0.95
+          ],
+          "thumb": "assets/products/look-6-3.webp"
+        }
+      ]
+    }
+  ]
+}
